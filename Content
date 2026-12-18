@@ -1,0 +1,30 @@
+Recommended Project Title:
+
+Holiday Package Purchase Prediction Using Machine Learning
+
+Project Objective:
+
+Predict whether a customer is likely to purchase a holiday package using customer demographics, travel preferences, and behavioural information.
+
+Business Problem:
+
+Trips & Travel.com wants to improve its marketing campaigns by identifying customers who are more likely to purchase holiday packages. Machine Learning can help the company target potential customers and reduce unnecessary marketing expenditure.
+
+Technologies Used:
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
+- Machine Learning
+- Exploratory Data Analysis (EDA)
+- Data Preprocessing
+- Feature Engineering
+- Hyperparameter Tuning
+Machine Learning Algorithms:
+1. Logistic Regression
+2. Decision Tree Classifier
+3. Random Forest Classifier
+4. Gradient Boosting Classifier
